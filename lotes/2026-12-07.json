@@ -1,0 +1,56 @@
+{
+ "data": "2026-12-07",
+ "tema": "Trend papel de presente: recado de quem mora longe na TV da ceia de Natal (telas reais)",
+ "posts": [
+  {
+   "id": "2026-12-07-story-1800",
+   "tipo": "story",
+   "titulo": "Story 1/4: A cadeira vazia",
+   "legenda": "",
+   "midia": [
+    "midia/2026-12-07/story-1800.mp4"
+   ],
+   "horario": "2026-12-07T18:00:00-03:00"
+  },
+  {
+   "id": "2026-12-07-story-1805",
+   "tipo": "story",
+   "titulo": "Story 2/4: O presente na TV",
+   "legenda": "",
+   "midia": [
+    "midia/2026-12-07/story-1805.mp4"
+   ],
+   "horario": "2026-12-07T18:05:00-03:00"
+  },
+  {
+   "id": "2026-12-07-story-1810",
+   "tipo": "story",
+   "titulo": "Story 3/4: O recado pelo link",
+   "legenda": "",
+   "midia": [
+    "midia/2026-12-07/story-1810.mp4"
+   ],
+   "horario": "2026-12-07T18:10:00-03:00"
+  },
+  {
+   "id": "2026-12-07-story-1815",
+   "tipo": "story",
+   "titulo": "Story 4/4: O vídeo às 18:30",
+   "legenda": "",
+   "midia": [
+    "midia/2026-12-07/story-1815.mp4"
+   ],
+   "horario": "2026-12-07T18:15:00-03:00"
+  },
+  {
+   "id": "2026-12-07-reels",
+   "tipo": "reel",
+   "titulo": "Reels: A Vó Lourdes na TV da ceia",
+   "legenda": "Este ano, a Vó Lourdes não vinha para a ceia. Ela mora em Portugal. Então abriu o link da festa no celular, gravou um recado em vídeo e enviou. Na hora da ceia, o recado apareceu na TV da sala, e a família inteira parou para ouvir.\n\nNo Mural da Festa, quem mora longe manda vídeo, áudio ou recado pelo link, sem baixar aplicativo, e tudo aparece na TV da festa.\n\nMande FESTA no direct.\n\nTelas reais do app. Cenas ilustrativas criadas com IA.\n#natal #ceiadenatal #natalemfamilia #saudade #muraldafesta",
+   "midia": [
+    "midia/2026-12-07/reels.mp4"
+   ],
+   "horario": "2026-12-07T18:30:00-03:00"
+  }
+ ]
+}
