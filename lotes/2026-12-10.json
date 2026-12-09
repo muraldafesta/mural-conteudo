@@ -1,0 +1,66 @@
+{
+ "data": "2026-12-10",
+ "tema": "Trend Wrapped: a festa em números (telas reais, festa de demonstração)",
+ "posts": [
+  {
+   "id": "2026-12-10-story-1800",
+   "tipo": "story",
+   "titulo": "Story 1/5: A festa em números",
+   "legenda": "",
+   "midia": [
+    "midia/2026-12-10/story-1800.mp4"
+   ],
+   "horario": "2026-12-10T18:00:00-03:00"
+  },
+  {
+   "id": "2026-12-10-story-1804",
+   "tipo": "story",
+   "titulo": "Story 2/5: 18 homenagens",
+   "legenda": "",
+   "midia": [
+    "midia/2026-12-10/story-1804.mp4"
+   ],
+   "horario": "2026-12-10T18:04:00-03:00"
+  },
+  {
+   "id": "2026-12-10-story-1808",
+   "tipo": "story",
+   "titulo": "Story 3/5: 12 fotos",
+   "legenda": "",
+   "midia": [
+    "midia/2026-12-10/story-1808.mp4"
+   ],
+   "horario": "2026-12-10T18:08:00-03:00"
+  },
+  {
+   "id": "2026-12-10-story-1812",
+   "tipo": "story",
+   "titulo": "Story 4/5: 6 recados",
+   "legenda": "",
+   "midia": [
+    "midia/2026-12-10/story-1812.mp4"
+   ],
+   "horario": "2026-12-10T18:12:00-03:00"
+  },
+  {
+   "id": "2026-12-10-story-1816",
+   "tipo": "story",
+   "titulo": "Story 5/5: 1 álbum, às 18:30",
+   "legenda": "",
+   "midia": [
+    "midia/2026-12-10/story-1816.mp4"
+   ],
+   "horario": "2026-12-10T18:16:00-03:00"
+  },
+  {
+   "id": "2026-12-10-reels",
+   "tipo": "reel",
+   "titulo": "Reels: A festa da Fernanda em números",
+   "legenda": "A retrospectiva da festa de 40 anos da Fernanda, a festa de demonstração do Mural da Festa: 18 pessoas mandaram homenagem pelo celular, 12 fotos, 6 recados de carinho e 1 álbum de recordações pronto no fim da noite. Ninguém precisou pedir foto no grupo depois.\n\nNo Mural da Festa, os convidados enviam fotos, recados, áudios e vídeos pelo celular, sem baixar aplicativo, e a retrospectiva da festa fica pronta sozinha.\n\nMande FESTA no direct.\n\nTelas reais do app.\n#retrospectiva #aniversario #festa40anos #albumdefotos #muraldafesta",
+   "midia": [
+    "midia/2026-12-10/reels.mp4"
+   ],
+   "horario": "2026-12-10T18:30:00-03:00"
+  }
+ ]
+}
